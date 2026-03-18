@@ -1,0 +1,58 @@
+
+>> Fron End run steps
+
+>Go to main path run npm install then npm run dev front end will get open at http://localhost:5173/
+
+----------------------------------------------------------------------------------------------------------
+
+>> Back end
+    -- There are two backend
+	    1. with user authentication and JWT token
+		  This backed services require front end page to have register user and log page in user page
+		  so only registered user can log in and access blogs and add blogs all other fearues.
+			But presetn sign in and log in is there in front end project so this will not work
+			if run this as back end project
+			
+		2. BloggingApplication-Backend- you have to run this project to work front end without sing in and log in users
+		   blog. So run this project in eclipse and access the applicatipon
+
+
+
+-----------------------------------------------------------------------------------------------
+
+Improvements:-
+ 1. Need to create and integrate sign in user and log in user page to work with securety and JWT backedn services
+     (currently if you click on log in button it says comming soon that wh 1 Backend server with security and JWT does not work)
+For api testing do or follow the same steps as you follow for other project. alll working fine
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+>>
